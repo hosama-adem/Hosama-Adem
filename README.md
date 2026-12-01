@@ -1,40 +1,105 @@
+<!-- ══════════════════════════════════════════════════════════════════════════════ -->
+<!--                         HOSAMA ADEM — GITHUB PROFILE                         -->
+<!--   Senior Backend Systems Engineer · Production AI Architect · A2SV Fellow   -->
+<!-- ══════════════════════════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-# Hosama Adem
+<!-- ═══════════════════ HERO BANNER ═══════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:161b22,60:1f6feb,85:388bfd,100:58a6ff&height=220&section=header&text=&fontSize=0" width="100%" alt="Header" />
 
-**Backend engineer, Addis Ababa**
+<!-- ═══════════════════ DYNAMIC TYPING NAME & ROLES ═══════════════════ -->
+<a href="https://github.com/hosama-adem">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=40&duration=2500&pause=99999&color=58A6FF&center=true&vCenter=true&repeat=false&width=460&height=52&lines=Hosama+Adem" alt="Hosama Adem" />
+</a>
 
-Ledger-grade payments, small distributed systems, and AI tools.
-Go and Python. A2SV fellow. ETCPC 2025 honorable mention.
+<br/>
 
-[Portfolio](https://hosama.me) · [LinkedIn](https://www.linkedin.com/in/hosama-adem) · [X](https://x.com/hosamadem) · [YouTube](https://youtube.com/@TechWithHos) · [Email](mailto:hosamaadem8@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1200&color=8B949E&center=true&vCenter=true&repeat=true&width=860&height=34&lines=Senior+Backend+%26+Distributed+Systems+Engineer;Production+AI+%26+Cloud+Systems+Architect;A2SV+Fellow+%7C+ETCPC+2025+Honorable+Mention+%7C+800%2B+DSA+Solved;Architect+%40+SRAHub+%C2%B7+Founder+%40+Tech+With+Hos;Specializing+in+Go%2C+Python%2C+FastAPI%2C+Kubernetes+%26+Docker" alt="Senior Roles Tagline" />
+
+<br/><br/>
+
+<!-- ═══════════════════ SOCIAL & PROFESSIONAL BADGES ═══════════════════ -->
+<a href="https://www.linkedin.com/in/hosama-adem" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>&nbsp;
+<a href="https://x.com/hosamadem" target="_blank">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>&nbsp;
+<a href="https://youtube.com/@TechWithHos" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>&nbsp;
+<a href="https://t.me/ethhostech" target="_blank">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+</a>&nbsp;
+<a href="https://hosamaadem-portfolio.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>&nbsp;
+<a href="mailto:hosamaadem8@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br/><br/>
+
+<!-- ═══════════════════ ABOUT ME ═══════════════════ -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&repeat=false&width=750&height=40&lines=System+Reliability+%C2%B7+High+Concurrency+%C2%B7+Algorithmic+Rigor" alt="System Reliability · High Concurrency · Algorithmic Rigor" />
 
 </div>
 
----
-
-### Selected work
-
-[**Twofold**](https://github.com/hosama-adem/two-fold-wallet) — A digital wallet whose balances come from double-entry postings. Idempotent transfers, ordered locks, webhook reconciliation. Go, PostgreSQL, Next.js. Sandbox only.
-
-[**CodeSentinel**](https://github.com/hosama-adem/codesentinel-platform) — Reviews a GitHub pull request with an LLM and leaves line-level comments. FastAPI, Redis, Next.js. [Live demo](https://codesentinel-three.vercel.app).
-
-[**Spotter**](https://github.com/hosama-adem/spotter-truck-routing) — Picks a truck corridor by the weather at arrival, not the weather right now. Django, React, MapLibre. [Live demo](https://spotter-truck-routing.vercel.app).
-
-[**go-loadbalancer**](https://github.com/hosama-adem/go-loadbalancer) — Round-robin HTTP load balancer in Go. Health checks, retries, tests.
-
-[**A2SV solved questions**](https://github.com/hosama-adem/A2SV_Solved_Questions) — 700+ contest and interview solutions in Python and C++. Codeforces, LeetCode, A2SV.
-
-### Stack
-
-Go · Python · TypeScript · PostgreSQL · Redis · Docker · FastAPI · Gin · Next.js
-
-### Now
-
-Shipping Twofold. Open to backend and distributed-systems roles.
+<table align="center">
+  <tr>
+    <td>
+      ⚙️ Backend &amp; distributed-systems engineer and <b>A2SV (Africa to Silicon Valley) Fellow</b> at ASTU, building <b>fault-tolerant, high-concurrency services in Go</b> and <b>production AI systems</b> with Python, FastAPI &amp; Docker.<br/>
+      🧱 I architect <a href="https://github.com/hosama-adem/two-fold-wallet"><b>Twofold</b></a>, a ledger-grade wallet, plus concurrent load balancers and <b>Clean Architecture / DDD</b> APIs, alongside RAG pipelines and AI code-review &amp; security tooling like <a href="https://codesentinel-three.vercel.app"><b>CodeSentinel</b></a>.<br/>
+      🏆 Algorithms are my training ground: <a href="https://github.com/hosama-adem/A2SV_Solved_Questions"><b>800+ problems solved</b></a> across Codeforces, LeetCode &amp; HackerRank and an <b>ETCPC 2025 Honorable Mention</b>.<br/>
+      🌐 Open-source contributor to <a href="https://github.com/fastapi/fastapi"><b>FastAPI</b></a>, exploring OpenTelemetry-native observability with <a href="https://github.com/SigNoz/signoz"><b>SigNoz</b></a> to keep systems fast and resilient under load.<br/>
+      🎥 <b>Architect @ SRAHub</b> and founder of <a href="https://youtube.com/@TechWithHos"><b>Tech With Hos</b></a>, mentoring engineers in system design, Go concurrency and software craftsmanship.<br/>
+      Currently scaling distributed microservices and automated security analysis, and open to <b>backend, distributed systems &amp; AI infrastructure</b> roles.
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hosama-adem&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&langs_count=6" alt="Most used languages" />
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=hosama-adem&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile Views" />
+
+</div>
+
+<br/>
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <a href="https://github.com/hosama-adem"><img src="https://cdn.simpleicons.org/github/58A6FF" width="36" height="36" alt="GitHub" /></a><br/>
+  <img src="./assets/tech-stack.svg" alt="GitHub · Git · Postman · VS Code · PostgreSQL · MongoDB · Redis · MySQL · FastAPI · PyTorch · TensorFlow · scikit-learn · OpenCV · Docker · Kubernetes · GitHub Actions · Linux · Vercel · Bash · Go · Python · C · C++ · TypeScript · JavaScript · React" />
+</div>
+
+<br/>
+
+---
+
+### 📊 GitHub Activity & Real-Time Metrics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=hosama-adem&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="175" alt="GitHub Stats" />
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hosama-adem&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="175" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=hosama-adem&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="90%" alt="GitHub Streak Stats" />
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,15:388bfd,40:1f6feb,70:161b22,100:0d1117&height=120&section=footer" width="100%" alt="Footer" />
+
+<div align="center">
+  <sub>Architected with precision by <a href="https://github.com/hosama-adem"><b>Hosama Adem</b></a> • Built for scale, designed for impact. ⚡</sub>
 </div>
